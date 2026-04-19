@@ -1,0 +1,11 @@
+{
+	"name": "wp-dev",
+	"description": "WordPress development plugin — enforces WPCS, blocks insecure code patterns, and provides WP/WooCommerce development guidance",
+	"version": "1.4.0",
+	"author": {
+		"name": "Chris Kelley <hello@iwritecode.io>"
+	},
+	"scripts": {
+		"scan-hooks": "scripts/scan-hooks.sh"
+	}
+}
